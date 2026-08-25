@@ -1,0 +1,44 @@
+{
+  "name": "@tmkv/eslint-config",
+  "version": "1.0.0",
+  "description": "lint config for my projects",
+  "license": "MIT",
+  "author": "Kristjan Tammekivi",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "js-disable.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "lint": "eslint eslint.config.js index.js",
+    "knip": "knip"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "eslint": "^10.9.0",
+    "knip": "^6.32.2",
+    "typescript": "^6.0.3"
+  },
+  "peerDependencies": {
+    "eslint": "^10.9.0"
+  },
+  "dependencies": {
+    "@eslint-community/eslint-plugin-eslint-comments": "^4.7.2",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-plugin-import-x": "^4.17.1",
+    "eslint-plugin-mocha": "^12.0.2",
+    "eslint-plugin-prettier": "^5.5.6",
+    "eslint-plugin-unicorn": "^73.0.0",
+    "globals": "^17.11.0",
+    "typescript-eslint": "^8.67.0"
+  },
+  "allowScripts": {
+    "unrs-resolver": false
+  }
+}
